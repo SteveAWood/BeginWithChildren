@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668752397331",
+    "project_id": "beginwithchildern",
+    "storage_bucket": "beginwithchildern.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668752397331:android:1f437d4964830cd5196be6",
+        "android_client_info": {
+          "package_name": "com.beginwiththechildren.bwc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoHyOEevK56FjAxh5c0-wXywDU7R1kLus"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
