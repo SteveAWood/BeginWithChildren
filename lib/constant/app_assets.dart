@@ -2,7 +2,7 @@ class AppAssets {
   //---------------------Inital Path URL--------------------------------
 
   static const splashUrl = 'assets/splashAssets';
-  static const loginUrl = 'assets/loginAssets';
+  static const loginUrl = 'assets/loginRegistration';
   static const commonUrl = 'assets/commonAssets';
 
 //-----------------------Images URL-----------------------------
@@ -14,4 +14,9 @@ class AppAssets {
   static const imageNotFound = '$commonUrl/noImage.png';
   static const dataNotFound = '$commonUrl/dataNotFound.gif';
   static const bwcLogo = '$commonUrl/bwcLogo.png';
+
+
+//-----------------------Login And Registration-----------------------------
+  static const google = '$loginUrl/google.png';
+  static const apple = '$loginUrl/apple.png';
 }
